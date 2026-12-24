@@ -1,1 +1,0 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/wyse7enwy-hub/Mousetracker/main/MouseTracker.lua"))()
